@@ -1,6 +1,6 @@
 # Lights Out Blitz Solver
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-black) ![Python](https://img.shields.io/badge/Python-3-blue) ![License](https://img.shields.io/badge/license-MIT-green)
+[![make.fun](https://make.fun/badge/u-kiencx-lights-out-blitz-fastest-minimum-press-solver-399563e0.svg)](https://make.fun/bounty/u-kiencx-lights-out-blitz-fastest-minimum-press-solver-399563e0)
 
 Entry prepared for [Lights Out Blitz: Fastest Minimum-Press Solver](https://make.fun/bounty/u-kiencx-lights-out-blitz-fastest-minimum-press-solver-399563e0) on make.fun.
 
